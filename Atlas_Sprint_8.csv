@@ -1,0 +1,11 @@
+Task,Task ID,Status,Owner,Sprint,Due,Blocker,Next step
+Define active use,AT-101,Done,Maya,Sprint 8,12/16/2026,,
+Remove duplicate sign-ins,AT-102,Done,Noah,Sprint 8,12/17/2026,,
+Validate adoption counts,AT-103,Done,Maya,Sprint 8,12/18/2026,,
+Build weekly usage chart,AT-104,Done,Ava,Sprint 8,12/18/2026,,
+Test report filters,AT-105,Done,Eli,Sprint 8,12/22/2026,,
+Reconcile pilot totals,AT-106,Done,Noah,Sprint 8,12/24/2026,,
+Connect the analytics feed,AT-107,Blocked,Ravi,Sprint 8,12/15/2026,Waiting for read access to the analytics workspace,Ask the workspace owner to confirm the access date.
+Validate the leadership dashboard,AT-108,Blocked,Ava,Sprint 8,12/28/2026,Waiting for the analytics feed from AT-107,Confirm a test window once AT-107 is resolved.
+Draft rollout notes,AT-109,In progress,Leah,Sprint 8,12/23/2026,,Confirm a revised delivery date.
+Prepare team walkthrough,AT-110,To do,Eli,Sprint 8,12/29/2026,,

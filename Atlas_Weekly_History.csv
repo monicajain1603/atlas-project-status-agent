@@ -1,0 +1,3 @@
+snapshotKey,project,asOf,sprint,total,done,doneIds,blockedIds,source
+atlas_2026-12-11,Atlas | R&D adoption dashboard,2026-12-11,Sprint 7,8,7,,AT-107,Sample history
+atlas_2026-12-18,Atlas | R&D adoption dashboard,2026-12-18,Sprint 8,10,4,AT-101|AT-102|AT-103|AT-104,AT-107,Sample history
